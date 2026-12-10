@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/stepan4002/writing-assistant/actions/workflows/ci.yml"><img src="https://github.com/stepan4002/writing-assistant/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/stepan4002/writing-assistant/releases/latest"><img src="https://img.shields.io/github/v/release/stepan4002/writing-assistant?label=download" alt="Latest release"></a>
+  <a href="https://github.com/Nikolas-Stepan/writing-assistant/actions/workflows/ci.yml"><img src="https://github.com/Nikolas-Stepan/writing-assistant/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/Nikolas-Stepan/writing-assistant/releases/latest"><img src="https://img.shields.io/github/v/release/Nikolas-Stepan/writing-assistant?label=download" alt="Latest release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-informational" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/runs-100%25%20offline-success" alt="100% offline">
@@ -28,11 +28,11 @@
 Open **PowerShell** and paste:
 
 ```powershell
-irm https://raw.githubusercontent.com/stepan4002/writing-assistant/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/Nikolas-Stepan/writing-assistant/main/install.ps1 | iex
 ```
 
 It installs for your user only (no admin rights) and starts the app. Or download
-**[WritingAssistant-Setup.exe](https://github.com/stepan4002/writing-assistant/releases/latest/download/WritingAssistant-Setup.exe)**
+**[WritingAssistant-Setup.exe](https://github.com/Nikolas-Stepan/writing-assistant/releases/latest/download/WritingAssistant-Setup.exe)**
 and run it. Windows SmartScreen may warn because the installer isn't code-signed yet: click **More info → Run anyway**.
 
 <sub>Want to read it first? <a href="install.ps1"><code>install.ps1</code></a> is ~80 lines. Every release installer is <a href=".github/workflows/release.yml">built by GitHub Actions</a> from the tagged source.</sub>
@@ -87,7 +87,7 @@ Writing Assistant is an independent open-source project. It is not affiliated wi
 Requires **Node.js 20+**.
 
 ```bash
-git clone https://github.com/stepan4002/writing-assistant.git
+git clone https://github.com/Nikolas-Stepan/writing-assistant.git
 cd writing-assistant
 npm ci
 npm run dev        # run with hot reload
@@ -113,7 +113,7 @@ tests/          vitest unit tests for the engine logic
 Settings → Apps → *Writing Assistant* → Uninstall, or in PowerShell:
 
 ```powershell
-$env:WA_UNINSTALL='1'; irm https://raw.githubusercontent.com/stepan4002/writing-assistant/main/install.ps1 | iex; Remove-Item Env:WA_UNINSTALL
+$env:WA_UNINSTALL='1'; irm https://raw.githubusercontent.com/Nikolas-Stepan/writing-assistant/main/install.ps1 | iex; Remove-Item Env:WA_UNINSTALL
 ```
 
 ## 🗺️ Roadmap
