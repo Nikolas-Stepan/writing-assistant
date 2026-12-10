@@ -13,5 +13,5 @@
 ## Reporting a vulnerability
 
 Please **don't open a public issue** for security problems. Use GitHub's
-[private vulnerability reporting](https://github.com/stepan4002/writing-assistant/security/advisories/new).
+[private vulnerability reporting](https://github.com/Nikolas-Stepan/writing-assistant/security/advisories/new).
 Expect a reply within a week.

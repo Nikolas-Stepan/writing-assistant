@@ -6,13 +6,13 @@
   "main": "./out/main/index.js",
   "author": "Nikos",
   "license": "MIT",
-  "homepage": "https://github.com/stepan4002/writing-assistant",
+  "homepage": "https://github.com/Nikolas-Stepan/writing-assistant",
   "repository": {
     "type": "git",
-    "url": "https://github.com/stepan4002/writing-assistant.git"
+    "url": "https://github.com/Nikolas-Stepan/writing-assistant.git"
   },
   "bugs": {
-    "url": "https://github.com/stepan4002/writing-assistant/issues"
+    "url": "https://github.com/Nikolas-Stepan/writing-assistant/issues"
   },
   "scripts": {
     "dev": "electron-vite dev",

@@ -1,6 +1,6 @@
 # Writing Assistant - one-line installer for Windows 10/11
 #
-#   irm https://raw.githubusercontent.com/stepan4002/writing-assistant/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/Nikolas-Stepan/writing-assistant/main/install.ps1 | iex
 #
 # Downloads the latest WritingAssistant-Setup.exe from GitHub Releases, installs it
 # silently for the current user (no admin rights), and starts the app.
@@ -14,7 +14,7 @@
 
 function Install-WritingAssistant {
     $ErrorActionPreference = 'Stop'
-    $Url = 'https://github.com/stepan4002/writing-assistant/releases/latest/download/WritingAssistant-Setup.exe'
+    $Url = 'https://github.com/Nikolas-Stepan/writing-assistant/releases/latest/download/WritingAssistant-Setup.exe'
     $Name = 'Writing Assistant'
 
     # Windows may briefly refuse to run a brand-new unsigned .exe ("Access is denied")
